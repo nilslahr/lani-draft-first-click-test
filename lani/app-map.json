@@ -1,0 +1,23 @@
+{
+  "schema": "lani.app-map.v1",
+  "app": {
+    "id": "lani-draft-first-click-test",
+    "vendor": "com.example",
+    "version": "1",
+    "displayName": "Lani Draft First Click Test",
+    "root": ".",
+    "registryId": "com.example.lani-draft-first-click-test"
+  },
+  "tools": [],
+  "machine": [],
+  "repos": [
+    {
+      "id": "lani-draft-first-click-test",
+      "remote": "https://github.com/nilslahr/lani-draft-first-click-test.git",
+      "line": "main",
+      "may": "change"
+    }
+  ],
+  "signIns": [],
+  "build": []
+}
